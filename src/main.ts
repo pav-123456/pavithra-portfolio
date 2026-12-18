@@ -208,7 +208,7 @@ app.innerHTML = `
               <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
               <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
             </span>
-            Open to Software &amp; Full Stack Developer Roles
+            Open to Software Engineer &amp; Web Developer Roles
           </div>
 
           <h1 class="font-display text-4xl sm:text-5xl xl:text-6xl font-bold tracking-tight leading-[1.08] mb-4">
@@ -275,7 +275,8 @@ app.innerHTML = `
               </div>
 
               <div class="font-display font-bold text-lg text-slate-100">${PROFILE.name}</div>
-              <div class="text-xs text-slate-400 flex items-center gap-1.5 mt-1 mb-5">
+              <div class="text-xs font-medium text-sky-400 mt-0.5">Software Engineer · Web Developer</div>
+              <div class="text-xs text-slate-400 flex items-center gap-1.5 mt-1.5 mb-5">
                 ${icons.mapPin}
                 <span>${PROFILE.location}</span>
               </div>
@@ -289,9 +290,9 @@ app.innerHTML = `
                 <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
                 <span class="ml-2 text-slate-500 text-[11px]">developer.profile.ts</span>
               </div>
+              <div><span class="text-indigo-400">const</span> <span class="text-sky-300">roles</span> = [<span class="text-emerald-300">'Software Engineer'</span>, <span class="text-emerald-300">'Web Developer'</span>];</div>
               <div><span class="text-indigo-400">const</span> <span class="text-sky-300">stack</span> = [<span class="text-emerald-300">'MERN'</span>, <span class="text-emerald-300">'MySQL'</span>, <span class="text-emerald-300">'AI/LLM'</span>];</div>
               <div><span class="text-indigo-400">const</span> <span class="text-sky-300">degree</span> = <span class="text-amber-300">'B.Tech CSE (8.83)'</span>;</div>
-              <div><span class="text-indigo-400">const</span> <span class="text-sky-300">focus</span> = <span class="text-emerald-300">'Full Stack &amp; APIs'</span>;</div>
             </div>
           </div>
         </div>
@@ -553,7 +554,7 @@ app.innerHTML = `
         <div class="section-label justify-center">06 // Contact</div>
         <h2 class="section-title mb-3">Let's Connect &amp; Build Together</h2>
         <p class="text-slate-400">
-          Open to Software Developer, Full Stack MERN Developer, and internship/graduate engineering opportunities.
+          Open to Software Engineer, Web Developer, Full Stack MERN Developer, and graduate engineering opportunities.
         </p>
       </div>
 

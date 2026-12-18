@@ -61,17 +61,17 @@ export const PROFILE = {
   name: 'Pavithra Acharya',
   initials: 'PA',
   avatarUrl: '/profile.jpg',
-  headline: 'Final-year B.Tech Computer Science Student & Full Stack Developer',
+  headline: 'Software Engineer · Web Developer · Full Stack MERN',
   typingPhrases: [
-    'Full Stack MERN Developer.',
+    'Software Engineer.',
+    'Web Developer & Full Stack MERN Developer.',
     'Final-year B.Tech CSE Student (8.83 CGPA).',
     'AI & RESTful API Integrator.',
-    'Building scalable, user-centric web apps.',
   ],
   summary:
-    'Final-year B.Tech Computer Science student (CGPA 8.83) and Software Developer with two internships across full stack web development, REST APIs, databases and AI/LLM integration. Built an AI-powered Smart Interview Platform on the MERN stack, with Postman testing, debugging and Git/GitHub Agile teamwork.',
+    'Final-year B.Tech Computer Science student (CGPA 8.83), Software Engineer, and Web Developer with two internships across full stack web development, REST APIs, databases and AI/LLM integration. Built an AI-powered Smart Interview Platform on the MERN stack, with Postman testing, debugging and Git/GitHub Agile teamwork.',
   aboutExtended:
-    'Passionate about turning real-world problems into reliable software — from designing normalized SQL & MongoDB schemas and clean RESTful microservices to crafting responsive React and Tailwind CSS interfaces. Currently seeking Software Developer or Full Stack Engineer roles where I can contribute from day one.',
+    'Passionate about turning real-world problems into reliable software — from designing normalized SQL & MongoDB schemas and clean RESTful microservices to crafting responsive React and Tailwind CSS interfaces. Currently seeking Software Engineer, Web Developer, or Full Stack Developer roles where I can contribute from day one.',
   location: 'Udyavara, Udupi, Karnataka',
   email: 'acharyapavithra24@gmail.com',
   phone: '+91 8197042478',
