@@ -78,8 +78,8 @@ Add your deployed Vercel URL here.
 
 ## 📬 Connect With Me
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: Add your LinkedIn profile URL
+- GitHub: github.com/pav-123456
+- LinkedIn: linkedin.com/in/pavithra-acharya-1bb6b0329
 
 ## 📄 License
 
